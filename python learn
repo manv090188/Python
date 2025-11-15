@@ -1,0 +1,3 @@
+Python is case-sensitive
+print () is function. It prints whatever is between the (). 
+if it is a string, cover it with " " or ' '.
